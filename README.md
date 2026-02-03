@@ -13,6 +13,10 @@ If any step fails:
 
 Atomicity protects protocols, not users.
 
+
+Website: https://cryptalend.com 
+
+Telegram: https://t.me/cryptalend 
 ---
 
 ## Execution Risk Is Shifted Entirely to the Borrower
@@ -68,3 +72,7 @@ Crypto-native capital access:
 - Enables non-developers to participate
 
 Flash loans remain a tool — but not the foundation.
+
+Website: https://cryptalend.com 
+
+Telegram: https://t.me/cryptalend 
